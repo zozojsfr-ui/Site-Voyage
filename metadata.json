@@ -1,0 +1,6 @@
+{
+  "name": "Evasia Narrative",
+  "description": "Créateurs de voyages d'exception pour les explorateurs en quête de sens et de raffinement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
